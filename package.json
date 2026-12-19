@@ -1,6 +1,6 @@
 {
   "name": "fng-colour-picker",
-  "version": "0.12.0-beta.378",
+  "version": "0.12.0-beta.379",
   "description": "Color picker for forms-angular",
   "main": "fng-colour-picker.js",
   "scripts": {
