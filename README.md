@@ -22,8 +22,10 @@ In your Mongoose schemas you can set up fields like this:
 Options can be added to a fngColourPicker object within the form object.
 A complete list of setting options can be found in the Settings section of [this page](https://github.com/ruhley/angular-color-picker).
 
-For (my) convenience, the following defaults have been changed from https://github.com/zhaber/angular-js-bootstrap-datetimepicker:
+For (my) convenience, the following defaults have been changed from https://github.com/ruhley/angular-color-picker:
 
     alpha: false,
-    swatch-only: true
+    swatchOnly: true
+
+Ctrl+Click (or Cmd+Click on macOS) on the colour swatch opens an inline text input pre-filled with the current colour value so you can copy it or type/paste an exact colour (hex, rgb, hsl, or CSS colour name).
 
